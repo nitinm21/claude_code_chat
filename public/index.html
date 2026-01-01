@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Claude Subscription Chat</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Claude Code Bridge</p>
+          <h1>Subscription Chat</h1>
+        </div>
+        <div class="status" id="status">Checking Claude CLI…</div>
+      </header>
+
+      <main class="chat-shell">
+        <div class="chat-window" id="chat-window" aria-live="polite"></div>
+        <form class="composer" id="composer">
+          <label class="sr-only" for="message">Your message</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Ask anything..."
+            rows="1"
+            required
+          ></textarea>
+          <button type="submit">Send</button>
+        </form>
+        <p class="hint">Claude replies are generated through your local Claude Code CLI session.</p>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
